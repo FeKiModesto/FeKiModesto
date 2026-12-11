@@ -74,11 +74,11 @@
 ## 📁 Repositórios recentes
 
 <!-- START_REPOS -->
+- 🔹 [Games-Repository](https://github.com/FeKiModesto/Games-Repository) — Repositório pessoal feito para lançar projetos de jogos feito por um fã dos jogos publicados!
 - 🔹 [Naike-Mobile](https://github.com/FeKiModesto/Naike-Mobile) — Repositório voltado à criação do projeto Loja Naike da matéria de Mobile.
 - 🔹 [FeKiModesto](https://github.com/FeKiModesto/FeKiModesto) — README pessoal!
 - 🔹 [IA-CPzao](https://github.com/FeKiModesto/IA-CPzao) — Repositório focado na produção da IA para o "CPzao" de IoT.
 - 🔹 [Trabalhos_Java](https://github.com/FeKiModesto/Trabalhos_Java) — Um repositório voltado à postagem de atividades voltadas à matéria de Java.
-- 🔹 [DevOps-Cloud_Computing](https://github.com/FeKiModesto/DevOps-Cloud_Computing) — Repositório focado para os materiais de aula de DevOps.
 <!-- END_REPOS -->
 
 ---
